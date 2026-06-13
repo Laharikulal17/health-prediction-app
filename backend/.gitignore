@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Vue
+node_modules/
+dist/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
